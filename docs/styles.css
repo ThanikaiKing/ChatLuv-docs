@@ -1,4 +1,4 @@
-/* ChatLuv Privacy Policy Styles */
+/* Simple Privacy Policy Styles - Black Background, White Text */
 
 * {
     margin: 0;
@@ -6,21 +6,11 @@
     box-sizing: border-box;
 }
 
-:root {
-    --primary-color: #E91E63;
-    --secondary-color: #9C27B0;
-    --text-color: #333;
-    --text-light: #666;
-    --bg-color: #fff;
-    --border-color: #e0e0e0;
-    --hover-bg: #f5f5f5;
-}
-
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-family: Arial, sans-serif;
     line-height: 1.6;
-    color: var(--text-color);
-    background-color: var(--bg-color);
+    color: #b0b0b0;
+    background-color: #000000;
     padding: 20px;
     max-width: 900px;
     margin: 0 auto;
@@ -29,65 +19,58 @@ body {
 /* Header */
 .header {
     text-align: center;
-    padding: 40px 20px;
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    color: white;
-    border-radius: 12px;
-    margin-bottom: 40px;
+    padding: 20px;
+    margin-bottom: 30px;
 }
 
 .header h1 {
-    font-size: 2.5rem;
+    font-size: 2rem;
     margin-bottom: 10px;
-    font-weight: 700;
+    font-weight: normal;
+    color: #ffffff;
 }
 
 .header .subtitle {
     font-size: 1rem;
-    opacity: 0.9;
+    color: #ffffff;
 }
 
 .last-updated {
-    background-color: #fff3cd;
-    border-left: 4px solid #ffc107;
     padding: 15px;
     margin: 20px 0;
-    border-radius: 4px;
+    color: #b0b0b0;
 }
 
 .last-updated strong {
-    color: #856404;
+    color: #b0b0b0;
 }
 
 /* Contact Box */
 .contact-box {
-    background-color: #e3f2fd;
-    border-left: 4px solid #2196F3;
     padding: 20px;
     margin: 30px 0;
-    border-radius: 4px;
+    color: #b0b0b0;
 }
 
 .contact-box h3 {
-    color: #1976D2;
+    color: #ffffff;
     margin-bottom: 10px;
 }
 
 .contact-box p {
     margin: 5px 0;
+    color: #b0b0b0;
 }
 
 /* Table of Contents */
 .toc {
-    background-color: var(--hover-bg);
-    padding: 25px;
-    border-radius: 8px;
+    padding: 20px;
     margin: 30px 0;
 }
 
 .toc h2 {
     margin-bottom: 15px;
-    color: var(--primary-color);
+    color: #ffffff;
 }
 
 .toc ul {
@@ -99,14 +82,12 @@ body {
 }
 
 .toc a {
-    color: var(--primary-color);
-    text-decoration: none;
-    transition: all 0.3s ease;
+    color: #ffffff;
+    text-decoration: underline;
 }
 
 .toc a:hover {
-    text-decoration: underline;
-    color: var(--secondary-color);
+    color: #ffffff;
 }
 
 /* Content Sections */
@@ -115,39 +96,38 @@ body {
 }
 
 .section {
-    margin-bottom: 50px;
-    padding-bottom: 30px;
-    border-bottom: 1px solid var(--border-color);
-}
-
-.section:last-child {
-    border-bottom: none;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
 }
 
 h2 {
-    color: var(--primary-color);
-    font-size: 1.8rem;
-    margin-bottom: 20px;
-    margin-top: 30px;
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    font-weight: normal;
 }
 
 h3 {
-    color: var(--secondary-color);
-    font-size: 1.3rem;
-    margin-top: 25px;
-    margin-bottom: 15px;
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: normal;
 }
 
 h4 {
-    color: var(--text-color);
+    color: #ffffff;
     font-size: 1.1rem;
-    margin-top: 20px;
+    margin-top: 15px;
     margin-bottom: 10px;
+    font-weight: normal;
 }
 
 p {
     margin-bottom: 15px;
-    line-height: 1.8;
+    line-height: 1.6;
+    color: #b0b0b0;
 }
 
 ul, ol {
@@ -157,71 +137,70 @@ ul, ol {
 
 li {
     margin-bottom: 8px;
-    line-height: 1.7;
+    line-height: 1.6;
+    color: #b0b0b0;
 }
 
 /* Important Notice Box */
 .important-box {
-    background-color: #ffebee;
-    border-left: 4px solid #f44336;
     padding: 20px;
-    margin: 25px 0;
-    border-radius: 4px;
+    margin: 20px 0;
+    color: #b0b0b0;
 }
 
 .important-box strong {
-    color: #c62828;
-    font-size: 1.1rem;
+    color: #b0b0b0;
 }
 
 /* Info Box */
 .info-box {
-    background-color: #e8f5e9;
-    border-left: 4px solid #4caf50;
     padding: 20px;
-    margin: 25px 0;
-    border-radius: 4px;
+    margin: 20px 0;
+    color: #b0b0b0;
 }
 
 .info-box strong {
-    color: #2e7d32;
+    color: #b0b0b0;
+}
+
+/* Code */
+code {
+    color: #b0b0b0;
+    background-color: #000000;
 }
 
 /* Links */
 a {
-    color: var(--primary-color);
+    color: #b0b0b0;
     text-decoration: underline;
-    transition: color 0.3s ease;
 }
 
 a:hover {
-    color: var(--secondary-color);
+    color: #b0b0b0;
 }
 
 /* Summary Section */
 .summary {
-    background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(156, 39, 176, 0.1));
-    padding: 30px;
-    border-radius: 12px;
-    margin: 40px 0;
+    padding: 20px;
+    margin: 30px 0;
 }
 
 .summary h2 {
-    color: var(--primary-color);
+    color: #ffffff;
     margin-top: 0;
 }
 
 /* Footer */
 .footer {
     text-align: center;
-    padding: 40px 20px;
-    margin-top: 60px;
-    border-top: 2px solid var(--border-color);
-    color: var(--text-light);
+    padding: 30px 20px;
+    margin-top: 40px;
+    color: #b0b0b0;
 }
 
 .footer p {
     margin: 10px 0;
+    color: #b0b0b0;
 }
 
 /* Responsive Design */
@@ -231,71 +210,15 @@ a:hover {
     }
     
     .header h1 {
-        font-size: 1.8rem;
-    }
-    
-    h2 {
         font-size: 1.5rem;
     }
     
+    h2 {
+        font-size: 1.3rem;
+    }
+    
     h3 {
-        font-size: 1.2rem;
-    }
-    
-    .toc {
-        padding: 15px;
-    }
-}
-
-/* Print Styles */
-@media print {
-    body {
-        max-width: 100%;
-        padding: 0;
-        color: #000;
-    }
-    
-    .header {
-        background: none;
-        color: #000;
-        border: 2px solid #000;
-    }
-    
-    .toc {
-        page-break-after: always;
-    }
-    
-    .section {
-        page-break-inside: avoid;
-    }
-    
-    a {
-        color: #000;
-        text-decoration: underline;
-    }
-    
-    a[href]:after {
-        content: " (" attr(href) ")";
-        font-size: 0.8em;
-    }
-}
-
-/* Smooth Scroll */
-html {
-    scroll-behavior: smooth;
-}
-
-/* Highlight on target */
-:target {
-    animation: highlight 2s ease-out;
-}
-
-@keyframes highlight {
-    0% {
-        background-color: rgba(233, 30, 99, 0.2);
-    }
-    100% {
-        background-color: transparent;
+        font-size: 1.1rem;
     }
 }
 
