@@ -1,0 +1,301 @@
+/* ChatLuv Privacy Policy Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #E91E63;
+    --secondary-color: #9C27B0;
+    --text-color: #333;
+    --text-light: #666;
+    --bg-color: #fff;
+    --border-color: #e0e0e0;
+    --hover-bg: #f5f5f5;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.header .subtitle {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.last-updated {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.last-updated strong {
+    color: #856404;
+}
+
+/* Contact Box */
+.contact-box {
+    background-color: #e3f2fd;
+    border-left: 4px solid #2196F3;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 4px;
+}
+
+.contact-box h3 {
+    color: #1976D2;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    margin: 5px 0;
+}
+
+/* Table of Contents */
+.toc {
+    background-color: var(--hover-bg);
+    padding: 25px;
+    border-radius: 8px;
+    margin: 30px 0;
+}
+
+.toc h2 {
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.toc ul {
+    list-style: none;
+}
+
+.toc li {
+    margin: 8px 0;
+}
+
+.toc a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.toc a:hover {
+    text-decoration: underline;
+    color: var(--secondary-color);
+}
+
+/* Content Sections */
+.content {
+    margin-top: 40px;
+}
+
+.section {
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: var(--secondary-color);
+    font-size: 1.3rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+h4 {
+    color: var(--text-color);
+    font-size: 1.1rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.7;
+}
+
+/* Important Notice Box */
+.important-box {
+    background-color: #ffebee;
+    border-left: 4px solid #f44336;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 4px;
+}
+
+.important-box strong {
+    color: #c62828;
+    font-size: 1.1rem;
+}
+
+/* Info Box */
+.info-box {
+    background-color: #e8f5e9;
+    border-left: 4px solid #4caf50;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 4px;
+}
+
+.info-box strong {
+    color: #2e7d32;
+}
+
+/* Links */
+a {
+    color: var(--primary-color);
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+/* Summary Section */
+.summary {
+    background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(156, 39, 176, 0.1));
+    padding: 30px;
+    border-radius: 12px;
+    margin: 40px 0;
+}
+
+.summary h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+    border-top: 2px solid var(--border-color);
+    color: var(--text-light);
+}
+
+.footer p {
+    margin: 10px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .header h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1.2rem;
+    }
+    
+    .toc {
+        padding: 15px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        max-width: 100%;
+        padding: 0;
+        color: #000;
+    }
+    
+    .header {
+        background: none;
+        color: #000;
+        border: 2px solid #000;
+    }
+    
+    .toc {
+        page-break-after: always;
+    }
+    
+    .section {
+        page-break-inside: avoid;
+    }
+    
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+    
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+    }
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Highlight on target */
+:target {
+    animation: highlight 2s ease-out;
+}
+
+@keyframes highlight {
+    0% {
+        background-color: rgba(233, 30, 99, 0.2);
+    }
+    100% {
+        background-color: transparent;
+    }
+}
+
